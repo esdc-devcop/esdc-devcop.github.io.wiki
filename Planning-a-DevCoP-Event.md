@@ -64,8 +64,8 @@ In case we need technical support during the session, please call: **819-934-939
 - 421 4942# as the Conference ID (touch screen is finicky, you need to make sure each number is pressed)
 - \* to Identify yourself as the moderator
 - \#### for PIN (on a touch screen, you may have to re-enter several times, 3-times and your connection is lost..)
-- \# # # to mute all the telephone lines
-- *3, then 2, then 3**, to mute beep sounds for incoming calls/hang-ups
+- \# # to mute all the telephone lines
+- **3, then 2, then 3**, to mute beep sounds for incoming calls/hang-ups
 - before the start of the session, ask one of the online attendees to verify they can hear the presenter, and can see the presentation slides
 
 ## Set-up the WebEx Coordinator's pc and web camera
